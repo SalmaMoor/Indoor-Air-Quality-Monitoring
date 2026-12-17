@@ -1,0 +1,10 @@
+# Local credentials and certificate configuration
+**/config.h
+**/certificates.h
+*.key
+*.pem
+.env
+.env.*
+build/
+.vscode/
+.DS_Store
