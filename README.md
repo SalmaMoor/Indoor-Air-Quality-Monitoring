@@ -28,7 +28,7 @@ The current sketch does not measure particulate matter. CO₂ ppm is disabled by
 
 ![Original computer dashboard](docs/computer-dashboard.png)
 
-### Web and mobile views from the team presentation
+### Web and mobile views
 
 ![Web dashboard](docs/slide-13/web-dashboard.png)
 
