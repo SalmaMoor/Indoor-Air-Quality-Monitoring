@@ -71,4 +71,4 @@ The revised code has not been compiled or tested on physical hardware. Check lib
 
 ## Security and attribution
 
-Never commit `config.h`, API tokens, Wi-Fi passwords or private keys. If credentials were previously committed, rotate them and review repository history. The original project was a 2024 team course project. Add team members and individual contributions and confirm permission to share the original media, especially where people appear in the demo.
+Never commit `config.h`, API tokens, Wi-Fi passwords or private keys. If credentials were previously committed, rotate them and review repository history. The original project was a 2024 course project.
