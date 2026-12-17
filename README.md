@@ -38,7 +38,7 @@ The current sketch does not measure particulate matter. CO₂ ppm is disabled by
 
 ![OLED photo from slide 13](docs/slide-13/oled-photo.png)
 
-The photos, dashboards and video document the original team project. They may show metrics or settings different from the revised firmware.
+The photos, dashboards and video document the original project. They may show metrics or settings different from the revised firmware.
 
 ## Setup
 
