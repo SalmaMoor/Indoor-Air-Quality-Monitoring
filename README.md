@@ -30,13 +30,13 @@ The current sketch does not measure particulate matter. CO₂ ppm is disabled by
 
 ### Web and mobile views
 
-![Web dashboard](docs/slide-13/web-dashboard.png)
+![Web dashboard](docs/dashboard-views/web-dashboard.png)
 
-![Web widget](docs/slide-13/web-widget.png)
+![Web widget](docs/dashboard-views/web-widget.png)
 
-![Mobile dashboard](docs/slide-13/mobile-dashboard.png)
+![Mobile dashboard](docs/dashboard-views/mobile-dashboard.png)
 
-![OLED photo from slide 13](docs/slide-13/oled-photo.png)
+![OLED photo from slide 13](docs/dashboard-views/oled-photo.png)
 
 The photos, dashboards and video document the original project. They may show metrics or settings different from the revised firmware.
 
